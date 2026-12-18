@@ -13,10 +13,3 @@ Landing page institucional estática da **Rosado Forense & Cibersegurança** (`r
 ## Visualização local
 
 Abra o arquivo `index.html` diretamente no navegador.
-
-## Checklist antes de publicar
-
-- [ ] Substituir o número provisório `5500000000000` nos links `wa.me` do `index.html` pelo WhatsApp oficial.
-- [ ] Confirmar o e-mail `contato@rosadoforense.com.br` e os dados do rodapé.
-- [ ] Atualizar a data `<lastmod>` em `sitemap.xml`.
-- [ ] Ativar a hospedagem (ex.: GitHub Pages) e configurar o domínio `rosadoforense.com.br`.
